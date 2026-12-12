@@ -24,11 +24,12 @@ et les couleurs de texte, de lignes et d'accent se recalculent toutes seules.
 |---|---|---|
 | Un texte du site (français et anglais) | `src/i18n/translations.js` | Chaque section a son bloc (`hero`, `about`, `projectsSection`...). Modifie la phrase en `fr` et sa version en `en`. |
 | Les phrases de la mascotte | `src/i18n/translations.js`, bloc `welcome`, liste `steps` | Une phrase par entrée, dans chaque langue. |
-| Le chiffre « projets en ligne » de l'accueil | `src/data/projects.js` | Il compte les projets du tableau : ajoute ou retire un projet. |
+| Le chiffre « projets » de l'accueil | `src/data/projects.js` | Il compte les projets du tableau : ajoute ou retire un projet. |
 | « certifications », « ans à coder », « + lignes de code » | `src/data/certifications.js` | Change les nombres `totalCertifications`, `yearsCoding` et `linesOfCode`. |
 | Ajouter ou retirer un projet | `src/data/projects.js` | Copie un bloc `{ ... }`, change ses champs. L'ordre du tableau est l'ordre d'affichage. |
-| L'aperçu (capture) d'un projet | `src/data/projects.js` | Dépose l'image (WebP ou PNG) dans `src/assets/projects/`, ajoute son `import` en haut du fichier, puis `image: monImage`. Elle s'affiche en entier, sans recadrage. |
-| La composition d'une carte projet | `src/data/projects.js`, champ `layout` | `'a'` fenêtre inclinée, `'b'` aperçu en arche (pour une capture plutôt carrée), `'c'` volet qui chevauche. |
+| L'aperçu (capture) d'un projet | `src/data/projects.js` | Dépose l'image (WebP ou PNG) dans `src/assets/projects/`, ajoute son `import` en haut du fichier, puis `image: monImage`. Elle s'affiche en entier dans la fenêtre. Tant que `image` vaut `null`, « Aperçu en préparation » s'affiche. |
+| La catégorie d'un projet (index « Archive ») | `src/data/projects.js`, champ `category` | `{ fr: '...', en: '...' }`. |
+| Marquer un projet « en développement » | `src/data/projects.js`, champ `status` | `status: 'development'` active l'identité en développement. Supprime la ligne quand le projet est terminé, et renseigne `year`, `demo` et `github`. |
 | La couleur d'une carte projet | `src/data/projects.js`, champ `theme` | `'wine'`, `'pink'`, `'plum'` ou `'lemon'`. |
 | Ton rôle, le problème, le résultat d'un projet | `src/data/projects.js`, champs `role`, `problem`, `result` | Remplace `null` par `{ fr: '...', en: '...' }`. |
 | Les compétences, leur territoire | `src/data/skills.js` | Change le champ `territory` (`daily`, `practice` ou `exploration`). Les liens avec les projets se calculent d'après la `stack`. |

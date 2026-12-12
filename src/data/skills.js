@@ -125,8 +125,8 @@ export const skills = [
     territory: 'practice',
     match: ['three.js'],
     usage: {
-      fr: 'De la 3D dans le navigateur : scène météo animée, effets visuels, et l’introduction de ce portfolio.',
-      en: '3D in the browser: an animated weather scene, visual effects, and this portfolio’s introduction.',
+      fr: 'De la 3D dans le navigateur, pour l’introduction de ce portfolio.',
+      en: '3D in the browser, for this portfolio’s introduction.',
     },
   },
   {
@@ -135,8 +135,8 @@ export const skills = [
     territory: 'practice',
     match: ['react three fiber'],
     usage: {
-      fr: 'Three.js dans React : la scène 3D de Weather Companion.',
-      en: 'Three.js inside React: the 3D scene of Weather Companion.',
+      fr: 'Three.js dans React, pour des scènes 3D intégrées à une interface.',
+      en: 'Three.js inside React, for 3D scenes integrated into an interface.',
     },
   },
   {
@@ -155,8 +155,8 @@ export const skills = [
     territory: 'practice',
     match: ['python'],
     usage: {
-      fr: 'Le côté données de Personal Finance Manager.',
-      en: 'The data side of Personal Finance Manager.',
+      fr: 'Mes premiers pas en scripts et en traitement de données.',
+      en: 'My first steps in scripting and data processing.',
     },
   },
   {
@@ -165,8 +165,8 @@ export const skills = [
     territory: 'practice',
     match: ['pandas'],
     usage: {
-      fr: 'Manipuler et analyser les données financières de Personal Finance Manager.',
-      en: 'Handling and analyzing the financial data of Personal Finance Manager.',
+      fr: 'Manipuler et analyser des données.',
+      en: 'Handling and analyzing data.',
     },
   },
   {
@@ -207,8 +207,8 @@ export const skills = [
     territory: 'exploration',
     match: ['tensorflow.js', 'mobilenetv2', 'keras'],
     usage: {
-      fr: 'Le cap de ma licence (option IA, à l’IFRI). Premier projet publié ici dans ce domaine : AgriTech Bénin, réalisé lors du hackathon IndabaX Bénin, où une IA analyse des photos de plantes. Je commence aussi par Python et Pandas.',
-      en: 'The focus of my degree (AI track, at IFRI). The first project published here in this field: AgriTech Bénin, built during the IndabaX Bénin hackathon, where an AI analyzes photos of plants. I am also starting with Python and Pandas.',
+      fr: 'Le cap de ma licence (option IA, à l’IFRI). Premier projet publié ici dans ce domaine : AgriTech Bénin, en développement, né lors du hackathon IndabaX Bénin, où une IA analyse des photos de plantes. Je commence aussi par Python et Pandas.',
+      en: 'The focus of my degree (AI track, at IFRI). The first project published here in this field: AgriTech Bénin, in development, born at the IndabaX Bénin hackathon, where an AI analyzes photos of plants. I am also starting with Python and Pandas.',
     },
   },
   {
@@ -227,8 +227,8 @@ export const skills = [
     territory: 'exploration',
     match: ['postgresql'],
     usage: {
-      fr: 'Des bases de données relationnelles. Il figure dans la stack de Personal Finance Manager.',
-      en: 'Relational databases. It appears in the stack of Personal Finance Manager.',
+      fr: 'Des bases de données relationnelles, que j’explore de temps en temps.',
+      en: 'Relational databases, which I explore from time to time.',
     },
   },
   {

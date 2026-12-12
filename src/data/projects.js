@@ -1,28 +1,27 @@
-// Chaque projet : titre, accroche et description bilingues ({ fr, en }), stack,
-// image, liens et couleur de carte (wine, pink, plum ou lemon).
-// layout : composition de la carte sur ordinateur.
-//   'a' fenêtre de navigateur inclinée, texte dessous
-//   'b' texte dessus, aperçu en arche (pour une capture plutôt carrée ou haute)
-//   'c' aperçu sur un bloc décalé, texte en volet qui chevauche
-// imagePosition (optionnel) : partie de la capture à montrer si elle est
-// recadrée, par exemple 'top center' ou 'center'.
-// L'ordre de ce tableau est l'ordre d'affichage.
-// problem, role et result sont optionnels ({ fr, en } ou null) : un champ à
-// null n'est pas affiché.
+// Projets de la section "Projets". L'ordre du tableau est l'ordre d'affichage ;
+// tous les projets ont la même importance.
+//
+// Champs :
+//   id, theme     couleur du projet : 'wine', 'pink', 'plum' ou 'lemon'
+//   status        'development' pour un projet en cours (identité "en développement")
+//   category      catégorie affichée dans l'archive { fr, en }
+//   title         "Nom : précision" (le nom court est affiché en grand)
+//   tagline, description   textes { fr, en }
+//   year          année, ou null (un projet en développement affiche son état à la place)
+//   stack         technologies
+//   image         capture d'écran importée (ou null : un aperçu en préparation s'affiche)
+//   github, demo  liens (ou null : le bouton n'apparaît pas)
+//   problem, role, result   optionnels { fr, en } ou null (non affichés si null)
 
-import smartCalculatorImg from '../assets/projects/smart-calculator.webp';
-import WeatherApp from '../assets/projects/weather.webp';
 import numera from '../assets/projects/numera.webp';
 import niceCreation from '../assets/projects/nice-creation.webp';
-import pokedex from '../assets/projects/pokedex.webp';
-import personalFinance from '../assets/projects/personal-finance.webp';
-
 
 const projects = [
   {
     id: 'eri',
     theme: 'plum',
-    layout: 'a',
+    status: 'development',
+    category: { fr: 'Plateforme', en: 'Platform' },
     problem: null,
     role: null,
     result: null,
@@ -32,8 +31,8 @@ const projects = [
       en: 'Every skill becomes visible proof.',
     },
     description: {
-      fr: "Plateforme mobile-first conçue pour les artisans et indépendants béninois, où chaque savoir-faire devient une preuve visible : profils avec galeries de réalisations, avis clients vérifiés par lien d’invitation, score de fiabilité lisible en un coup d’œil, et présentation rédigée avec l’aide de l’IA, pensée pour faire trouver les bons professionnels, pas seulement les lister. Projet de démonstration : les profils, avis, scores et toutes les informations présentés sont purement fictifs, et prêts à être remplacés par des données réelles en cas de concrétisation du projet.",
-      en: 'A mobile-first platform designed for Beninese craftspeople and freelancers, where every skill becomes visible proof: profiles with galleries of their work, customer reviews verified through an invitation link, a reliability score readable at a glance, and a presentation written with the help of AI, built to help people find the right professionals, not just list them. Demonstration project: the profiles, reviews, scores and all the information shown are purely fictional, and ready to be replaced with real data if the project becomes real.',
+      fr: "Èrí est une plateforme mobile-first pour les artisans et indépendants béninois. Un profil réunit une galerie de réalisations, des avis clients vérifiés par lien d’invitation et un score de fiabilité lisible en un coup d’œil, avec une présentation rédigée avec l’aide de l’IA. Le but : faire trouver les bons professionnels, pas seulement les lister. Aujourd’hui, c’est un projet front-end de démonstration : 9 écrans, 8 artisans fictifs (Cotonou, Calavi, Porto-Novo), des comptes, profils, avis et invitations enregistrés localement sur l’appareil, et une IA simulée par des modèles de texte. Prochaine étape : Supabase pour l’authentification, la base de données et les photos, et un vrai modèle de langage appelé depuis une fonction serveur.",
+      en: 'Èrí is a mobile-first platform for Beninese craftspeople and freelancers. A profile brings together a gallery of their work, customer reviews verified through an invitation link and a reliability score readable at a glance, with a presentation written with the help of AI. The goal: help people find the right professionals, not just list them. Today it is a front-end demonstration project: 9 screens, 8 fictional craftspeople (Cotonou, Calavi, Porto-Novo), accounts, profiles, reviews and invitations stored locally on the device, and an AI simulated with text templates. Next step: Supabase for authentication, the database and photos, and a real language model called from a server function.',
     },
     year: null,
     stack: ['React', 'Vite', 'JavaScript', 'Tailwind CSS', 'React Router', 'Lucide React', 'SVG', 'localStorage'],
@@ -45,18 +44,19 @@ const projects = [
   {
     id: 'agritech-benin',
     theme: 'lemon',
-    layout: 'c',
+    status: 'development',
+    category: { fr: 'IA et agriculture', en: 'AI and agriculture' },
     problem: null,
     role: null,
     result: null,
-    title: 'AgriTech Bénin : diagnostic des plantes malades par IA',
+    title: 'AgriTech Bénin : l’IA au service des agriculteurs',
     tagline: {
-      fr: 'Une photo de la plante, un diagnostic.',
-      en: 'A photo of the plant, a diagnosis.',
+      fr: 'L’IA au service de l’agriculture béninoise.',
+      en: 'AI in service of Beninese agriculture.',
     },
     description: {
-      fr: "Une plateforme pour les agriculteurs qui n’ont pas facilement accès aux remèdes : ils envoient la photo d’une plante malade à l’IA de la plateforme, qui indique de quoi elle souffre. L’analyse se fait directement dans le navigateur, sans serveur, avec un modèle de classification d’images (MobileNetV2) à 6 classes, maïs et tomate. Projet réalisé lors du hackathon de l’événement IndabaX Bénin.",
-      en: 'A platform for farmers who do not have easy access to remedies: they send a photo of a sick plant to the platform’s AI, which tells them what the plant is suffering from. The analysis runs directly in the browser, without a server, using an image classification model (MobileNetV2) with 6 classes, corn and tomato. Project built during the hackathon of the IndabaX Bénin event.',
+      fr: "Un projet qui explore comment l’intelligence artificielle peut soutenir l’agriculture au Bénin. L’idée : analyser des photos de plants de tomate pour aider à repérer d’éventuelles maladies, puis, à terme, donner des conseils utiles aux agriculteurs. La vision à long terme : rendre la solution accessible grâce à des interactions simples et, potentiellement, à un support des langues locales. Né lors du hackathon de l’événement IndabaX Bénin, le projet est en développement.",
+      en: 'A project exploring how artificial intelligence can support agriculture in Benin. The idea: analyze photos of tomato plants to help identify possible diseases and, eventually, give farmers useful guidance. The longer-term vision: make the solution accessible through simple interactions and, potentially, local-language support. Born at the IndabaX Bénin hackathon, the project is in development.',
     },
     year: null,
     stack: ['React', 'Vite', 'JavaScript', 'CSS', 'TensorFlow.js', 'MobileNetV2', 'Keras', 'localStorage'],
@@ -66,55 +66,33 @@ const projects = [
   },
 
   {
-    id: 'perso-1',
+    id: 'money-map',
     theme: 'wine',
-    layout: 'a',
+    status: 'development',
+    category: { fr: 'Finance personnelle', en: 'Personal finance' },
     problem: null,
     role: null,
     result: null,
-    title: 'Smart-Calculator',
+    title: 'Money Map : gestion de finances personnelles',
     tagline: {
-      fr: "Plus qu'une calculatrice, un outil intelligent.",
-      en: 'More than a calculator: an intelligent tool.',
+      fr: 'Comprendre, organiser et suivre ses finances.',
+      en: 'Understand, organize and track your finances.',
     },
     description: {
-      fr: "Une calculatrice moderne développée avec HTML, CSS et JavaScript. Ce projet va bien au-delà d'une calculatrice classique en proposant une interface élégante, une expérience utilisateur fluide et de nombreuses fonctionnalités avancées.",
-      en: 'A modern calculator built with HTML, CSS and JavaScript. It goes far beyond a classic calculator, with an elegant interface, a smooth user experience and many advanced features.',
+      fr: "Money Map est une application de gestion de finances personnelles qui aide à mieux comprendre, organiser et suivre son argent. Elle rend la gestion financière plus claire grâce à une interface intuitive, au suivi des dépenses, à l’organisation des finances et à des visualisations utiles. Le projet est en développement : l’interface fonctionne pour l’instant avec des données de démonstration.",
+      en: 'Money Map is a personal finance management application that helps people better understand, organize and track their money. It makes financial management clearer through an intuitive interface, expense tracking, financial organization and useful visual insights. The project is in development: the interface currently runs on demonstration data.',
     },
-    year: '2025 · 2026',
-    stack: ['Html', 'CSS', 'JS'],
-    image: smartCalculatorImg,
-    github: 'https://github.com/ABIMEMirabelle20/Calculatrice_JS.git',
-    demo: 'https://abimemirabelle20.github.io/Calculatrice_JS/',
-  },
-
-  {
-    id: 'perso-2',
-    theme: 'pink',
-    layout: 'b',
-    problem: null,
-    role: null,
-    result: null,
-    title: 'Weather_app',
-    tagline: {
-      fr: 'La météo prend vie en 3D, en temps réel.',
-      en: 'Weather comes alive in 3D, in real time.',
-    },
-    description: {
-      fr: "Application météo React couplée à une scène 3D (react-three-fiber) qui réagit aux conditions réelles : soleil animé par ciel clair, nuages qui dérivent, pluie ou neige qui tombent selon la météo du moment. Géolocalisation automatique, prévisions horaires et journalières, sans clé API.",
-      en: 'A React weather app paired with a live 3D scene (react-three-fiber) that reacts to real conditions: an animated sun on clear skies, drifting clouds, falling rain or snow depending on the weather. Automatic geolocation, hourly and daily forecasts, no API key required.',
-    },
-    year: '2026',
-    stack: ['React', 'Three.js', 'React Three Fiber', 'Vite'],
-    image: WeatherApp,
-    github: 'https://github.com/ABIMEMirabelle20/weather_app',
-    demo: 'https://weatherapp-indol-nine.vercel.app/',
+    year: null,
+    stack: ['React', 'Vite', 'TypeScript', 'Tailwind CSS', 'Recharts', 'Lucide React'],
+    image: null,
+    github: null,
+    demo: null,
   },
 
   {
     id: 'perso-3',
-    theme: 'plum',
-    layout: 'c',
+    theme: 'pink',
+    category: { fr: 'Jeu', en: 'Game' },
     problem: null,
     role: null,
     result: null,
@@ -136,8 +114,8 @@ const projects = [
 
   {
     id: 'perso-4',
-    theme: 'lemon',
-    layout: 'a',
+    theme: 'plum',
+    category: { fr: 'Site vitrine', en: 'Showcase site' },
     problem: null,
     role: null,
     result: null,
@@ -155,52 +133,6 @@ const projects = [
     image: niceCreation,
     github: 'https://github.com/ABIMEMirabelle20/Site_Nice_Crochet.git',
     demo: 'https://site-nice-crochet.vercel.app/',
-  },
-
-  {
-    id: 'perso-5',
-    theme: 'wine',
-    layout: 'c',
-    problem: null,
-    role: null,
-    result: null,
-    title: 'Pokédex : encyclopédie interactive des Pokémon',
-    tagline: {
-      fr: 'Attrapez-les tous… mais commencez par les trouver.',
-      en: 'Find them all… but start by finding them.',
-    },
-    description: {
-      fr: "Une expérience interactive qui transforme l’univers des Pokémon en une exploration dynamique, intuitive et ludique. Les utilisateurs peuvent rechercher des Pokémon par nom, type ou génération, découvrir leurs caractéristiques, évolutions et capacités, et même interagir avec des animations et des effets visuels qui rendent la navigation captivante.",
-      en: 'An interactive experience that transforms the world of Pokémon into a dynamic, intuitive, and fun exploration. Users can search for Pokémon by name, type, or generation, discover their characteristics, evolutions, and abilities, and even interact with animations and visual effects that make navigation captivating.',
-    },
-    year: '2026',
-    stack: ['React', 'Vite', 'Three.js'],
-    image: pokedex,
-    github: 'https://github.com/ABIMEMirabelle20/pokedex_game.git',
-    demo: 'https://pokedexgame-alpha.vercel.app/',
-  },
-
-  {
-    id: 'perso-6',
-    theme: 'pink',
-    layout: 'a',
-    problem: null,
-    role: null,
-    result: null,
-    title: 'Personal Finance Manager : gestionnaire de finances personnelles',
-    tagline: {
-      fr: 'Chaque centime compte, chaque dépense a son histoire.',
-      en: 'Every penny counts, every expense has its story.',
-    },
-    description: {
-      fr: "Une application de gestion financière personnelle qui permet aux utilisateurs de suivre leurs revenus, dépenses et investissements de manière intuitive et efficace. Les utilisateurs peuvent visualiser leurs finances à travers des graphiques interactifs, définir des budgets, recevoir des alertes de dépenses et obtenir des conseils personnalisés pour améliorer leur santé financière.",
-      en: 'A personal finance management application that allows users to track their income, expenses, and investments in an intuitive and efficient manner. Users can visualize their finances through interactive charts, set budgets, receive expense alerts, and get personalized advice to improve their financial health.',
-    },
-    year: '2026',
-    stack: ['JS', 'Python', 'PostgreSQL', 'Pandas'],
-    image: personalFinance,
-    github: 'https://github.com/ABIMEMirabelle20/Personal_finance_manager.git',
-    demo: 'https://personal-finance-manager-weld-phi.vercel.app/',
   },
 ];
 

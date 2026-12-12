@@ -53,7 +53,7 @@ export const translations = {
       badge: 'construire · apprendre · explorer · ',
       mascotAlt: 'Illustration de Mirabelle',
       stats: {
-        projects: 'projets en ligne',
+        projects: 'projets',
         certifications: 'certifications',
         years: 'ans à coder',
       },
@@ -97,7 +97,7 @@ export const translations = {
     projectsSection: {
       eyebrow: 'Projets',
       title: 'Ce que j’ai construit.',
-      lead: 'Du site vitrine à la plateforme d’IA. Quand un projet est en ligne, tu trouves son code source et sa démo.',
+      lead: 'Une exposition de mes projets. Choisis-en un pour voir son aperçu, ses technologies et où il en est.',
       empty: 'Les projets arrivent bientôt.',
       project: 'Le projet',
       problem: 'Le problème',
@@ -114,6 +114,13 @@ export const translations = {
       slide: (index, total) => `Projet ${index} sur ${total}`,
       swipe: 'Glisse pour explorer',
       main: 'Projet principal',
+      archive: 'Archive',
+      archiveLabel: 'Choisir un projet',
+      figure: 'Planche',
+      devLabel: 'En développement',
+      devNote: 'Version de travail. Le projet évolue encore.',
+      previewSoon: 'Aperçu en préparation',
+      previewAlt: (name) => `Aperçu de l’interface de ${name}`,
     },
     skillsSection: {
       eyebrow: 'Compétences',
@@ -260,7 +267,7 @@ export const translations = {
       badge: 'build · learn · explore · ',
       mascotAlt: 'Illustration of Mirabelle',
       stats: {
-        projects: 'live projects',
+        projects: 'projects',
         certifications: 'certifications',
         years: 'years coding',
       },
@@ -304,7 +311,7 @@ export const translations = {
     projectsSection: {
       eyebrow: 'Projects',
       title: 'What I have built.',
-      lead: 'From a showcase site to an AI platform. When a project is online, you will find its source code and a live demo.',
+      lead: 'An exhibition of my projects. Pick one to see its preview, its technologies and where it stands.',
       empty: 'Projects are coming soon.',
       project: 'The project',
       problem: 'The problem',
@@ -321,6 +328,13 @@ export const translations = {
       slide: (index, total) => `Project ${index} of ${total}`,
       swipe: 'Swipe to explore',
       main: 'Main project',
+      archive: 'Archive',
+      archiveLabel: 'Choose a project',
+      figure: 'Plate',
+      devLabel: 'In development',
+      devNote: 'Working version. The project is still evolving.',
+      previewSoon: 'Preview in preparation',
+      previewAlt: (name) => `Preview of the ${name} interface`,
     },
     skillsSection: {
       eyebrow: 'Skills',
